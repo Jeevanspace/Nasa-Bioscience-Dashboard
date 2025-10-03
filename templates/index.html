@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NASA Bioscience Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="header">
+    <h1>NASA Bioscience Explorer</h1>
+    <p class="subtitle">Explore publications — summaries, keywords, and related experiments.</p>
+    <div class="search-row">
+        <input id="q" placeholder="Search by title, abstract, or keywords..." autofocus>
+        <button id="searchBtn">Search</button>
+    </div>
+</header>
+<main class="container">
+    <section class="left">
+        <div id="results"></div>
+        <div id="pager"></div>
+    </section>
+    <section class="right">
+        <div id="detail" class="card">Select a publication to see details</div>
+        <div id="graph" class="card">
+            <h3>Related Publication Dependency</h3> 
+            <p>Visualizing related papers for the currently selected publication:</p>
+            <div id="graphArea" style="height:600px; border:1px solid #ddd; border-radius:6px; background:#fff;"></div>
+        </div>
+    </section>
+</main>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
